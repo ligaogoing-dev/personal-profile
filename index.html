@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">个人空间</div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#gallery">相册</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 首页区域 -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <div class="avatar-wrapper">
+                        <img src="https://via.placeholder.com/200" alt="头像" class="avatar" id="avatar">
+                    </div>
+                </div>
+                <h1 class="hero-title">你好，我是 <span class="gradient-text">你的名字</span></h1>
+                <p class="hero-subtitle">欢迎来到我的个人空间</p>
+                <div class="scroll-indicator">
+                    <div class="mouse"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我区域 -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">关于我</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="intro-text" id="intro-text">
+                            正在加载个人介绍...
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 相册区域 -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">生活相册</h2>
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- 照片将通过 JavaScript 动态添加 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 社交媒体区域 -->
+        <section id="contact" class="social-section">
+            <div class="container">
+                <h2 class="section-title">联系我</h2>
+                <div class="social-links" id="social-links">
+                    <!-- 社交媒体链接将通过 JavaScript 动态添加 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 个人博客. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
